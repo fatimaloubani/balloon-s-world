@@ -4,61 +4,54 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Our Videos | Balloon's World</title>
-
-    <link rel="stylesheet" href="style.css">
-
-    <style>
-        .videos-page {
-            min-height: 100vh;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            align-items: center;
-            text-align: center;
-            padding: 30px;
-            background: linear-gradient(135deg, #f4f8fc, #e5eef7);
-        }
-
-        .videos-page h1 {
-            font-size: 42px;
-            color: #547a9e;
-            margin-bottom: 15px;
-        }
-
-        .videos-page p {
-            color: #71869a;
-            font-size: 17px;
-            margin-bottom: 30px;
-        }
-
-        .home-btn {
-            background: #547a9e;
-            color: white;
-            padding: 14px 30px;
-            border-radius: 30px;
-            text-decoration: none;
-        }
-
-        .home-btn:hover {
-            background: #365b7c;
-        }
-    </style>
+    <link rel="stylesheet" href="gallery.css">
 </head>
 
 <body>
 
-    <main class="videos-page">
+    <main class="gallery-page">
 
-        <h1>Welcome to Our Videos ♡</h1>
-
-        <p>
-            Beautiful moments and magical celebrations
-            are coming soon!
-        </p>
-
-        <a href="index.html" class="home-btn">
+        <a href="index.html" class="back-home">
             ← Back to Home
         </a>
+
+        <header class="gallery-header">
+            <p class="subtitle">Balloon's World</p>
+            <h1>Our Beautiful Videos ♡</h1>
+            <p>Watch our magical celebrations!</p>
+        </header>
+
+        <section class="videos-grid">
+
+            <div class="video-card">
+                <video controls>
+                    <source src="videos/video1.mp4" type="video/mp4">
+                    Your browser does not support video.
+                </video>
+                <h3>Beautiful Celebrations</h3>
+            </div>
+
+            <div class="video-card">
+                <video controls>
+                    <source src="videos/video2.mp4" type="video/mp4">
+                    Your browser does not support video.
+                </video>
+                <h3>Special Moments</h3>
+            </div>
+
+            <div class="video-card">
+                <video controls>
+                    <source src="videos/video3.mp4" type="video/mp4">
+                    Your browser does not support video.
+                </video>
+                <h3>Magical Decorations</h3>
+            </div>
+
+        </section>
+
+        <footer>
+            Made with love ♡ Balloon's World
+        </footer>
 
     </main>
 

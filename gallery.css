@@ -1,0 +1,153 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(
+        135deg,
+        #d9efff,
+        #c5e5ff,
+        #eaf5ff
+    );
+    min-height: 100vh;
+    color: #547a9e;
+    overflow-x: hidden;
+}
+
+/* Small pink balloons */
+
+body::before,
+body::after {
+    position: fixed;
+    font-size: 35px;
+    opacity: 0.75;
+    pointer-events: none;
+    z-index: 0;
+}
+
+body::before {
+    content: "🎈";
+    top: 30px;
+    left: 25px;
+}
+
+body::after {
+    content: "🎈";
+    bottom: 30px;
+    right: 25px;
+}
+
+.gallery-page {
+    position: relative;
+    z-index: 1;
+    max-width: 1200px;
+    margin: auto;
+    padding: 35px 25px;
+}
+
+.back-home {
+    display: inline-block;
+    text-decoration: none;
+    color: white;
+    background: #79aee0;
+    padding: 12px 25px;
+    border-radius: 30px;
+    transition: 0.3s;
+}
+
+.back-home:hover {
+    background: #ed9fbe;
+    transform: translateY(-3px);
+}
+
+.gallery-header {
+    text-align: center;
+    padding: 55px 10px 45px;
+}
+
+.subtitle {
+    color: #e99ab9;
+    letter-spacing: 3px;
+    font-weight: bold;
+}
+
+.gallery-header h1 {
+    font-size: 38px;
+    margin: 15px 0;
+    color: #547a9e;
+}
+
+.gallery-header p:last-child {
+    color: #7996b1;
+    font-size: 16px;
+}
+
+/* Photos */
+
+.photos-grid,
+.videos-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 28px;
+}
+
+.photo-card,
+.video-card {
+    background: rgba(255,255,255,0.75);
+    padding: 15px;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(90,130,170,0.12);
+    transition: 0.3s;
+}
+
+.photo-card:hover,
+.video-card:hover {
+    transform: translateY(-5px);
+}
+
+.photo-card img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 14px;
+}
+
+.video-card video {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 14px;
+    background: #d8eaff;
+}
+
+.photo-card h3,
+.video-card h3 {
+    text-align: center;
+    padding: 15px 5px 8px;
+    color: #547a9e;
+}
+
+footer {
+    text-align: center;
+    padding: 50px 10px 20px;
+    color: #7996b1;
+}
+
+@media (max-width: 650px) {
+    .photos-grid,
+    .videos-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-header h1 {
+        font-size: 28px;
+    }
+
+    .photo-card img,
+    .video-card video {
+        height: 230px;
+    }
+}
