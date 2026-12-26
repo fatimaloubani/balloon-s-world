@@ -1,8 +1,4 @@
-/* =================================
-   BALLOON'S WORLD - JAVASCRIPT
-================================= */
 
-// LANGUAGE SWITCHER
 
 let currentLanguage = "en";
 
@@ -33,7 +29,6 @@ languageButton.addEventListener("click", function () {
 });
 
 
-// MOBILE MENU
 
 const menuToggle = document.getElementById("menuToggle");
 const navLinks = document.getElementById("navLinks");
@@ -53,7 +48,6 @@ menuToggle.addEventListener("click", function () {
 });
 
 
-// CLOSE MENU AFTER CLICKING A LINK
 
 document.querySelectorAll(".nav-links a").forEach(function (link) {
 
@@ -70,8 +64,6 @@ document.querySelectorAll(".nav-links a").forEach(function (link) {
 
 });
 
-
-// MUSIC PLAYER
 
 const music = document.getElementById("backgroundMusic");
 const musicToggle = document.getElementById("musicToggle");
@@ -102,13 +94,10 @@ musicToggle.addEventListener("click", function () {
 });
 
 
-// CURRENT YEAR
-
 document.getElementById("year").textContent =
     new Date().getFullYear();
 
 
-// NAVIGATION ACTIVE LINK
 
 const sections = document.querySelectorAll("section[id]");
 const navigationLinks = document.querySelectorAll(".nav-links a");
@@ -144,7 +133,6 @@ window.addEventListener("scroll", function () {
 });
 
 
-// WELCOME MESSAGE
 
 console.log("Welcome to Balloon's World!");
 console.log("Making every celebration magical!");
