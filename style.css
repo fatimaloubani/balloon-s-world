@@ -1,6 +1,4 @@
-/* =================================
-   BALLOON'S WORLD - STYLE
-================================= */
+
 
 :root {
     --blue: #0785b7;
@@ -53,7 +51,6 @@ img {
     max-width: 100%;
 }
 
-/* HEADER */
 
 .header {
     position: sticky;
@@ -172,7 +169,6 @@ img {
     font-size: 20px;
 }
 
-/* HERO */
 
 .hero {
     min-height: 410px;
@@ -287,7 +283,6 @@ img {
     text-shadow: 0 2px 10px rgba(0, 0, 0, 0.35);
 }
 
-/* GENERAL SECTIONS */
 
 .section {
     padding: 65px 5%;
@@ -310,7 +305,6 @@ img {
     font-size: 14px;
 }
 
-/* DECORATION CARDS */
 
 .decorations {
     padding-top: 25px;
@@ -381,7 +375,6 @@ img {
     white-space: nowrap;
 }
 
-/* ABOUT */
 
 .about {
     display: grid;
@@ -442,8 +435,6 @@ img {
     box-shadow: var(--shadow);
 }
 
-/* GALLERY */
-
 .gallery {
     background: #eef7ff;
 }
@@ -469,7 +460,6 @@ img {
     transform: translateY(-6px);
 }
 
-/* INSTAGRAM */
 
 .instagram {
     background: linear-gradient(135deg, #dff1ff, #edf7ff);
@@ -531,7 +521,6 @@ img {
     transform: translateY(-3px);
 }
 
-/* CONTACT */
 
 .contact {
     text-align: center;
@@ -556,7 +545,6 @@ img {
     font-size: 14px;
 }
 
-/* FOOTER */
 
 .footer {
     position: relative;
@@ -606,7 +594,6 @@ img {
     border-top: 1px solid rgba(255,255,255,0.25);
 }
 
-/* FLOATING BUTTONS */
 
 .whatsapp-float {
     position: fixed;
@@ -625,7 +612,6 @@ img {
 }
 
 
-/* ARABIC DIRECTION */
 
 html[dir="rtl"] body {
     direction: rtl;
@@ -656,7 +642,7 @@ html[dir="rtl"] .feature:last-child {
     border-left: none;
 }
 
-/* RESPONSIVE */
+
 
 @media (max-width: 1100px) {
     .navbar {
@@ -866,8 +852,6 @@ html[dir="rtl"] .feature:last-child {
 
 }
 
-/* About image - show full picture */
-
 .about-image {
     width: 100%;
     height: auto !important;
@@ -883,8 +867,7 @@ html[dir="rtl"] .feature:last-child {
     object-fit: contain !important;
     object-position: center;
 }
-* 
-/* OUR WORK SECTION */
+
 
 .Our-Work-grid {
     display: grid;
