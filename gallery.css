@@ -17,7 +17,6 @@ body {
     overflow-x: hidden;
 }
 
-/* Small pink balloons */
 
 body::before,
 body::after {
@@ -85,7 +84,6 @@ body::after {
     font-size: 16px;
 }
 
-/* Photos */
 
 .photos-grid,
 .videos-grid {
